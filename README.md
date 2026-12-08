@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-lgpd](https://github.com/jeffersongonca
 
 ```toml
 [dependencies]
-laravel-rust-lgpd = "0.1"
+jeffersongoncalves-laravel-rust-lgpd = "0.1"
 ```
 
 Register `LgpdServiceProvider` instead of `PrivacyServiceProvider`: it is the same provider (models, purposes, the `privacy_*` migrations and `privacy:*` commands), keyed with `LGPD_HASH_KEY`.
